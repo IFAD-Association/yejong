@@ -312,34 +312,13 @@
             }
         }
 
-     /* 모바일 */
+    /* 모바일 */
 @media screen and (max-width: 736px) {
 
-    /* 상단 학원명 제거 */
-    #header {
-        display: none !important;
-    }
-
-    /* 메뉴 항상 표시 */
+    /* 상단 헤더와 메뉴 제거 */
+    #header,
     #nav {
-        display: flex !important;
-        visibility: visible !important;
-        opacity: 1 !important;
-        position: relative !important;
-        transform: none !important;
-        margin: 0 !important;
-        height: auto !important;
-        min-height: 0 !important;
-        background: #ffffff !important;
-    }
-
-    #nav ul.links {
-        display: flex !important;
-        visibility: visible !important;
-        justify-content: center !important;
-        flex-wrap: nowrap !important;
-        width: 100% !important;
-        margin: 0 !important;
+        display: none !important;
     }
 
             #nav ul.links li a {
