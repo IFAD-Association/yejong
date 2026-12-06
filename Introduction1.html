@@ -1,0 +1,780 @@
+<!DOCTYPE HTML>
+<html lang="ko">
+<head>
+    <title>예종미술학원 | 실력과 사랑으로 지도합니다</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <meta name="description" content="예종미술학원은 유치부부터 전공반까지 즐겁게 배우며 실력을 키우는 회화 중심의 체계적인 미술교육을 제공합니다." />
+    <meta property="og:title" content="예종미술학원" />
+    <meta property="og:description" content="실력과 사랑으로 지도하는 예종미술학원. 회화 중심의 체계적인 미술교육을 만나보세요." />
+    <meta property="og:url" content="https://yejongart.co.kr/" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="images/new_favicon.ico" />
+    <link rel="stylesheet" href="assets/css/massively.css" />
+    <link rel="stylesheet" href="assets/css/massively-fontawesome-all.min.css" />
+    <noscript>
+        <link rel="stylesheet" href="assets/css/massively-noscript.css" />
+    </noscript>
+
+    <style>
+        /* 기본 설정 */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body,
+        #wrapper,
+        #main {
+            background: #ffffff;
+        }
+
+        #intro {
+            display: none !important;
+        }
+
+        /* 상단 로고 */
+        #header {
+            height: auto !important;
+            min-height: 0 !important;
+            padding: 1.35rem 1rem !important;
+            background: #ffffff !important;
+        }
+
+        #header .logo {
+            display: inline-block;
+            padding: 0 !important;
+            font-size: 1.55rem;
+            line-height: 1.35;
+            color: #333333 !important;
+        }
+
+        /* 메뉴바 */
+        #nav {
+            height: auto !important;
+            min-height: 0 !important;
+            background: #ffffff !important;
+        }
+
+        #nav ul.links {
+            min-height: 0 !important;
+            margin: 0 !important;
+        }
+
+        #nav ul.links li {
+            height: auto !important;
+        }
+
+        #nav ul.links li a {
+            height: auto !important;
+            padding: 0.7rem 1.15rem !important;
+            line-height: 1.4 !important;
+            font-size: 0.82rem;
+            letter-spacing: 0.03em;
+            color: #333333;
+        }
+
+        #nav ul.links li.active a {
+            color: #222222;
+        }
+
+        /* 메뉴 아래 학원 소개 영역 */
+        #main {
+            padding-top: 1.5rem !important;
+        }
+
+        #main > .post.featured {
+            margin-top: 0 !important;
+            padding-top: 0 !important;
+            margin-bottom: 2.75rem !important;
+        }
+
+        #main > .post.featured .major {
+            margin-bottom: 0 !important;
+            padding-top: 0 !important;
+            padding-bottom: 1.1rem !important;
+        }
+
+        #main > .post.featured .major .date {
+            margin-bottom: 0.5rem;
+        }
+
+        /* 메인 제목 공통 */
+        #main > .post.featured .major h2.academy-title {
+            margin-bottom: 0.75rem;
+            line-height: 1.4;
+        }
+
+        #main > .post.featured .major h2.academy-title a {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.25rem;
+            text-decoration: none;
+            border-bottom: none;
+        }
+
+        /* 첫 번째 줄 */
+        #main > .post.featured .major h2.academy-title .title-sub {
+            display: block;
+            font-size: 0.72em;
+            font-weight: 500;
+            line-height: 1.5;
+            white-space: nowrap;
+            letter-spacing: -0.035em;
+        }
+
+        /* 두 번째 줄 - 학원명 */
+        #main > .post.featured .major h2.academy-title .title-main {
+            display: block;
+            font-size: 1em;
+            font-weight: 700;
+            line-height: 1.4;
+            white-space: nowrap;
+            letter-spacing: -0.045em;
+        }
+
+        #main > .post.featured .major p {
+            max-width: 760px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+
+        #main > .post.featured .image.main {
+            margin-top: 0.75rem;
+            margin-bottom: 1.1rem;
+        }
+
+        #main > .post.featured .image.main img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        #main > .post.featured .actions {
+            margin-bottom: 0;
+        }
+
+        /* 커리큘럼 */
+        #curriculum {
+            margin-top: 0.5rem;
+        }
+
+        #curriculum article {
+            padding-bottom: 2.5rem;
+        }
+
+        #curriculum article header {
+            margin-bottom: 1rem;
+        }
+
+        #curriculum article header .date {
+            margin-bottom: 0.5rem;
+        }
+
+        #curriculum article header h2 {
+            margin-bottom: 0;
+        }
+
+        #curriculum article .image.fit {
+            margin-bottom: 1.25rem;
+        }
+
+        #curriculum article .image.fit img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        #curriculum article p {
+            margin-bottom: 1.25rem;
+        }
+
+        #curriculum article .actions {
+            margin-bottom: 0;
+        }
+
+        /* 풋터 전체 */
+        #footer {
+            display: block !important;
+            padding: 2.5rem 3rem !important;
+            background: #f7f7f7 !important;
+        }
+
+        #footer .footer-intro {
+            display: block;
+            width: 100%;
+            padding: 0 0 1.5rem !important;
+            margin: 0 0 1.75rem !important;
+            border-bottom: 1px solid #dddddd;
+        }
+
+        #footer .footer-intro h2 {
+            margin-bottom: 0.75rem;
+            color: #333333;
+        }
+
+        #footer .footer-intro p {
+            max-width: 760px;
+            margin-bottom: 0.5rem;
+            line-height: 1.8;
+        }
+
+        /* 캠퍼스 카드 2개를 동일한 구조로 배치 */
+        #footer .campus-list {
+            display: grid !important;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.5rem;
+            width: 100%;
+            padding: 0 !important;
+            margin: 0 !important;
+        }
+
+        #footer .campus-card {
+            display: block !important;
+            min-width: 0;
+            padding: 1.5rem !important;
+            margin: 0 !important;
+            background: #ffffff;
+            border: 1px solid #e6e6e6 !important;
+            border-radius: 4px;
+        }
+
+        #footer .campus-card h3 {
+            margin: 0 0 1rem;
+            color: #333333;
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        #footer .campus-card dl {
+            margin: 0;
+        }
+
+        #footer .campus-card dt {
+            margin: 0.85rem 0 0.25rem;
+            color: #666666;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+        }
+
+        #footer .campus-card dt:first-child {
+            margin-top: 0;
+        }
+
+        #footer .campus-card dd {
+            margin: 0;
+            font-size: 0.85rem;
+            line-height: 1.75;
+            overflow-wrap: anywhere;
+            word-break: normal;
+        }
+
+        #footer .campus-card a {
+            overflow-wrap: anywhere;
+        }
+
+        /* 저작권 영역 */
+        #copyright {
+            padding: 1.1rem 1rem !important;
+            background: #ffffff;
+        }
+
+        #copyright ul {
+            margin-bottom: 0;
+        }
+
+        /* 태블릿 */
+        @media screen and (max-width: 980px) {
+            #header {
+                padding: 1.15rem 1rem !important;
+            }
+
+            #nav ul.links li a {
+                padding: 0.7rem 0.8rem !important;
+                font-size: 0.8rem;
+            }
+
+            #main {
+                padding-top: 1.25rem !important;
+            }
+
+            #footer {
+                padding: 2rem !important;
+            }
+
+            #footer .campus-list {
+                gap: 1rem;
+            }
+
+            #footer .campus-card {
+                padding: 1.25rem !important;
+            }
+        }
+
+        /* 모바일 */
+        @media screen and (max-width: 736px) {
+            #header {
+                padding: 0.9rem 0.75rem !important;
+            }
+
+            #header .logo {
+                font-size: 1.3rem;
+            }
+
+            #nav ul.links li a {
+                padding: 0.65rem 0.5rem !important;
+                font-size: 0.72rem;
+                letter-spacing: 0;
+            }
+
+            #main {
+                padding-top: 1rem !important;
+            }
+
+            #main > .post.featured {
+                margin-bottom: 2rem !important;
+            }
+
+            #main > .post.featured .major {
+                padding-bottom: 0.85rem !important;
+            }
+
+            /* 모바일 메인 제목 */
+            #main > .post.featured .major h2.academy-title {
+                font-size: 1.55rem;
+                line-height: 1.4;
+            }
+
+            #main > .post.featured .major h2.academy-title .title-sub {
+                font-size: 0.78em;
+            }
+
+            #main > .post.featured .major h2.academy-title .title-main {
+                font-size: 1.15em;
+            }
+
+            #main > .post.featured .major p {
+                font-size: 0.9rem;
+                line-height: 1.8;
+            }
+
+            #curriculum article {
+                padding-bottom: 2rem;
+            }
+
+            #footer {
+                padding: 1.75rem 1.25rem !important;
+            }
+
+            #footer .footer-intro {
+                padding-bottom: 1.15rem !important;
+                margin-bottom: 1.25rem !important;
+            }
+
+            #footer .campus-list {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+
+            #footer .campus-card {
+                padding: 1.25rem !important;
+            }
+        }
+
+        /* 좁은 모바일 */
+        @media screen and (max-width: 420px) {
+            #nav ul.links li a {
+                padding: 0.6rem 0.35rem !important;
+                font-size: 0.68rem;
+            }
+
+            #main > .post.featured .major h2.academy-title {
+                font-size: 1.4rem;
+            }
+        }
+    </style>
+</head>
+
+<body class="is-preload">
+
+    <!-- 기존 인트로 영역: CSS로 숨김 -->
+    <div id="intro">
+        <h1>
+            실력과 사랑으로<br />
+            지도하는 예종미술학원
+        </h1>
+        <p>
+            유치부부터 전공반까지 성장 단계에 맞춘 체계적인<br />
+            <strong>회화 중심 미술교육</strong>을 제공합니다.
+        </p>
+        <ul class="actions">
+            <li>
+                <a href="#main" class="button icon solid solo fa-arrow-down scrolly">둘러보기</a>
+            </li>
+        </ul>
+    </div>
+
+    <div id="wrapper">
+
+        <!-- Header -->
+        <header id="header">
+            <a href="home-new.html" class="logo">예종미술학원</a>
+        </header>
+
+        <!-- Navigation -->
+        <nav id="nav">
+            <ul class="links">
+                <li class="active"><a href="home-new.html">홈</a></li>
+                <li><a href="Introduction1.html">학원 소개</a></li>
+                <li><a href="home-new.html#curriculum">교육과정</a></li>
+                <li><a href="#footer">위치 및 상담</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main -->
+        <div id="main">
+
+            <!-- Academy Introduction -->
+            <article class="post featured">
+                <header class="major">
+                    <span class="date">YEJONG ART ACADEMY</span>
+
+                    <h2 class="academy-title">
+                        <a href="home-new.html">
+                            <span class="title-sub">실력과 사랑으로 지도하는</span>
+                            <span class="title-main">예종미술학원</span>
+                        </a>
+                    </h2>
+
+                    <p>
+                        <strong>예종미술학원</strong>은 아이들이 미술을 즐겁게 배우면서도 한 단계씩 실력을 키워갈 수 있도록 지도하는
+                        <strong>회화 중심의 전문 미술 교육기관</strong>입니다.
+                        유치부부터 전공반까지 성장 단계에 맞춘 교육과 함께
+                        회화, 애니메이션, 디지털 회화 등 다양한 전문 과정을 운영합니다.
+                    </p>
+                </header>
+
+                <a href="Introduction1.html" class="image main">
+                    <img src="images/pic10.jpg" alt="예종미술학원 미술교육" />
+                </a>
+
+            </article>
+
+            <!-- 학원소개 -->
+            <section>
+
+                <h2><strong>실력과 사랑으로 지도하는 예종미술학원</strong></h2>
+
+                <p><strong>즐겁게 배우고, 제대로 성장하는 미술 교육</strong></p>
+
+                <p>
+                    예종미술학원은 아이들이 미술을 즐겁게 배우는 과정에서
+                    <strong>자신만의 표현력과 탄탄한 실력을 함께 키워가는 것</strong>을
+                    교육의 가장 중요한 가치로 생각합니다.
+                </p>
+
+                <p>
+                    단순히 그림을 완성하는 데 그치지 않고, 아이의 생각과 개성을 존중하면서
+                    기초부터 표현 기법까지 체계적으로 지도합니다.
+                </p>
+
+                <p>
+                    아이들이 미술을 좋아하는 마음을 잃지 않으면서도 한 단계씩 성장할 수 있도록
+                    <strong>실력과 사랑을 바탕으로 교육합니다.</strong>
+                </p>
+
+                <hr class="major" />
+
+                <!-- 전공 강사진: 수정된 핵심 내용 -->
+                <h2>전문성을 갖춘 전공 강사진</h2>
+
+                <p>
+                    미술은 회화, 디자인, 조형, 일러스트 등 세부 분야에 따라
+                    필요한 전문 지식과 교육 방식이 다릅니다.
+                </p>
+
+                <p>
+                    예종미술학원은
+                    <strong>각 분야의 전문성을 중요하게 생각하며,
+                    해당 분야를 깊이 있게 전공한 강사진의 전문적인 지도</strong>를 지향합니다.
+                </p>
+
+                <p>
+                    특히 회화 교육은
+                    <strong>회화 전공 강사진이 직접 지도</strong>하여
+                    기초 표현부터 다양한 회화 기법과 작품의 완성도까지
+                    체계적으로 실력을 키워갑니다.
+                </p>
+
+                <p>
+                    전공에 기반한 깊이 있는 지도는 아이들의 표현력을 넓히고,
+                    올바른 미술적 기초를 형성하는 데 중요한 역할을 합니다.
+                </p>
+
+                <hr class="major" />
+
+                <h2>성장 단계에 맞춘 체계적인 미술 교육</h2>
+
+                <p>
+                    예종미술학원은 <strong>유치부부터 초등부, 전공반까지</strong>
+                    아이들의 발달 단계와 학습 목표에 맞춘 교육을 진행합니다.
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>유치부</strong>:
+                        다양한 미술 활동을 통해 창의력과 표현의 즐거움을 발견합니다.
+                    </li>
+                    <li>
+                        <strong>초등부</strong>:
+                        기초 조형 능력과 관찰력, 표현력을 기르며 탄탄한 미술 실력을 쌓습니다.
+                    </li>
+                    <li>
+                        <strong>전공반</strong>:
+                        심화된 표현 기법과 작품 연구를 통해 전공자로서 필요한 역량을 발전시킵니다.
+                    </li>
+                </ul>
+
+                <p>
+                    아이마다 다른 관심과 개성을 존중하면서도
+                    단계별로 필요한 역량을 놓치지 않도록 지도합니다.
+                </p>
+
+                <hr class="major" />
+
+                <h2>회화를 중심으로 다양한 예술 분야 교육</h2>
+
+                <p>
+                    예종미술학원은 <strong>기초가 탄탄한 회화 교육을 중심으로</strong>
+                    다양한 미술 분야를 경험하고 발전시킬 수 있는 교육 과정을 운영합니다.
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>회화</strong>:
+                        관찰력과 조형 감각을 바탕으로 기초부터 심화 표현까지 지도합니다.
+                    </li>
+                    <li>
+                        <strong>애니메이션·일러스트</strong>:
+                        이야기와 상상력을 그림으로 표현하며 자신만의 창작 역량을 키웁니다.
+                    </li>
+                    <li>
+                        <strong>디지털 회화</strong>:
+                        디지털 도구를 활용한 회화적 표현 기법과 창작 과정을 익힙니다.
+                    </li>
+                </ul>
+
+                <p>
+                    다양한 분야를 경험하되, 각 분야의 특성에 맞는 전문적인 지도를 통해
+                    아이들의 가능성을 넓혀갑니다.
+                </p>
+
+                <hr class="major" />
+
+                <h2>아이들의 성장을 함께하는 교육 시스템</h2>
+
+                <p>
+                    예종미술학원은 수업 시간의 교육뿐 아니라
+                    아이들의 작품과 성장 과정을 소중하게 생각합니다.
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>작품 포트폴리오 앱 무료 제공</strong>:
+                        아이들의 작품을 기록하고 성장 과정을 확인할 수 있도록 지원합니다.
+                    </li>
+                    <li>
+                        <strong>특허 출원 및 심사 중인 미술교습법</strong>:
+                        아이들의 창의적 표현과 실력 향상을 위한 자체 미술교습법을 연구·개발하고 있습니다.
+                    </li>
+                </ul>
+
+                <p>
+                    <strong>27년간의 미술 교육 경험</strong>을 바탕으로
+                    자체 미술교습법을 연구·개발하고 있습니다.
+                    아이들의 창의적 표현과 실력 향상을 위한 예종만의 교육 노하우를 체계화하고 있으며,
+                    해당 교습법은 현재 <strong>특허 출원 및 심사 중</strong>입니다.
+                </p>
+
+                <p>
+                    아이들의 작은 변화와 성장을 놓치지 않고,
+                    각자의 가능성이 실력으로 이어질 수 있도록 함께합니다.
+                </p>
+
+                <hr class="major" />
+
+                <h2>즐겁게 배우는 마음이 실력이 되는 곳</h2>
+
+                <p>
+                    아이들이 미술을 통해 자신감을 얻고,
+                    스스로 표현하는 즐거움을 발견하며,
+                    꾸준히 성장할 수 있도록.
+                </p>
+
+                <p>
+                    <strong>예종미술학원은 실력과 사랑으로 아이들의 성장을 함께합니다.</strong>
+                </p>
+
+            </section>
+
+        </div>
+
+        <!-- Footer -->
+        <footer id="footer">
+
+            <!-- 학원 소개 -->
+            <section class="footer-intro">
+                <h2>예종미술학원</h2>
+                <p>
+                    예종미술학원은 즐겁게 배우고 실력으로 성장하는 회화 중심 미술교육을 통해
+                    아이들의 가능성과 표현력을 키워갑니다.
+                    실력과 사랑으로 아이들의 성장을 함께합니다.
+                </p>
+                <p>교육과정 및 상담은 각 캠퍼스로 문의해 주세요.</p>
+            </section>
+
+            <!-- 캠퍼스 정보: 영등포 → 문래 순서 -->
+            <div class="campus-list">
+
+                <!-- 영등포 캠퍼스 -->
+                <section class="campus-card">
+                    <h3>영등포 캠퍼스</h3>
+                    <dl>
+                        <dt>주소</dt>
+                        <dd>
+                            서울 영등포구 도영로 66, 2층<br />
+                            <a href="https://naver.me/5k7b8kQR" target="_blank" rel="noopener">지도 보기</a>
+                        </dd>
+
+                        <dt>전화</dt>
+                        <dd>
+                            <a href="tel:028321471">02-832-1471</a>
+                        </dd>
+
+                        <dt>이메일</dt>
+                        <dd>
+                            <a href="mailto:yejongart@gmail.com">yejongart@gmail.com</a>
+                        </dd>
+                    </dl>
+                </section>
+
+                <!-- 문래 캠퍼스 -->
+                <section class="campus-card">
+                    <h3>문래 캠퍼스</h3>
+                    <dl>
+                        <dt>주소</dt>
+                        <dd>
+                            서울 영등포구 선유로 58 (문래동3가), 2층<br />
+                            <a href="https://naver.me/GP2JOOXJ" target="_blank" rel="noopener">지도 보기</a>
+                        </dd>
+
+                        <dt>전화</dt>
+                        <dd>
+                            <a href="tel:0260122600">02-6012-2600</a>
+                        </dd>
+
+                        <dt>이메일</dt>
+                        <dd>
+                            <a href="mailto:yejongart@gmail.com">yejongart@gmail.com</a>
+                        </dd>
+                    </dl>
+                </section>
+
+            </div>
+        </footer>
+
+        <!-- Copyright -->
+        <div id="copyright">
+            <ul>
+                <li>&copy; 예종미술학원</li>
+                <li>YEJONG ART ACADEMY</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/massively-jquery.min.js"></script>
+    <script src="assets/js/massively-jquery.scrollex.min.js"></script>
+    <script src="assets/js/massively-jquery.scrolly.min.js"></script>
+    <script src="assets/js/massively-browser.min.js"></script>
+    <script src="assets/js/massively-breakpoints.min.js"></script>
+    <script src="assets/js/massively-util.js"></script>
+    <script src="assets/js/massively-main.js"></script>
+
+    <!-- 맨 위로 이동 버튼 -->
+    <style>
+        #back-to-top {
+            position: fixed;
+            right: 25px;
+            bottom: 25px;
+            width: 48px;
+            height: 48px;
+            border: none;
+            border-radius: 50%;
+            background: #ffffff;
+            color: #444444;
+            font-size: 25px;
+            font-weight: bold;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.18);
+            cursor: pointer;
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease, visibility 0.3s ease,
+                        background 0.3s ease;
+        }
+
+        #back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        #back-to-top:hover {
+            background: #f2f2f2;
+        }
+
+        @media screen and (max-width: 736px) {
+            #back-to-top {
+                width: 42px;
+                height: 42px;
+                right: 16px;
+                bottom: 16px;
+                font-size: 22px;
+            }
+        }
+    </style>
+
+    <button id="back-to-top" type="button" aria-label="맨 위로 이동">
+        ↑
+    </button>
+
+    <script>
+        (function () {
+            const backToTop = document.getElementById('back-to-top');
+
+            if (!backToTop) return;
+
+            window.addEventListener('scroll', function () {
+                if (window.scrollY > 250) {
+                    backToTop.classList.add('show');
+                } else {
+                    backToTop.classList.remove('show');
+                }
+            });
+
+            backToTop.addEventListener('click', function () {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        })();
+    </script>
+
+</body>
+</html>
