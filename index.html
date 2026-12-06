@@ -312,17 +312,24 @@
             }
         }
 
-       /* 모바일 */
+      /* 모바일 */
 @media screen and (max-width: 736px) {
 
-    /* 모바일 상단 중복 학원명 숨김 */
+    /* 모바일 상단 학원명 제거 */
     #header {
         display: none !important;
     }
 
-            #header .logo {
-                font-size: 1.3rem;
-            }
+    /* 메뉴를 화면 최상단에 배치 */
+    #nav {
+        margin-top: 0 !important;
+    }
+
+    #nav ul.links {
+        display: flex !important;
+        justify-content: center;
+        flex-wrap: nowrap;
+    }
 
             #nav ul.links li a {
                 padding: 0.65rem 0.5rem !important;
